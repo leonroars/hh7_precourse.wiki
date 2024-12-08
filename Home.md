@@ -10,7 +10,7 @@
 
 
 ## 3. Use case
-
+<image src = "https://raw.githubusercontent.com/leonroars/photo_distributor/main/hh7/prestudy/‎hh7_prestudy_usecase.‎001.jpeg" width = 900px>
 ## 4. Tech-Specs
 ### 4.1 회원가입 기능
 ### 4.2 로그인 기능
