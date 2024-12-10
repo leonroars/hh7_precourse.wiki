@@ -42,5 +42,3 @@ JWT 토큰 생성은 JJWT 라이브러리를 이용해 시행합니다. \
 
 
 <image src = "https://raw.githubusercontent.com/leonroars/photo_distributor/main/hh7/prestudy/‎hhp_prestudy_jwtauth_normal.‎001.jpeg" width = 1800px>
-
-
