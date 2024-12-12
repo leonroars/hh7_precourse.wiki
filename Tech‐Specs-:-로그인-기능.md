@@ -13,7 +13,7 @@
 # 계획
 JWT를 이용한 Authentication 과정을 포함한 로그인 과정의 전반적인 흐름은 다음과 같습니다.
 
-<image src = "https://raw.githubusercontent.com/leonroars/photo_distributor/main/hh7/prestudy/‎hhp_prestudy_jwtauth_normal.‎001.jpeg" width = 1800px>
+<image src = "https://raw.githubusercontent.com/leonroars/photo_distributor/main/hh7/prestudy/‎hhp_prestudy_jwtauth_normal.‎001.jpeg" width = "3000">
 
 위의 과정에서 중요한 부분은 다음과 같습니다.
 - 주어진 과제 시나리오 상 사용자의 ID, PW를 클라이언트로부터 직접 전달 받아야 합니다. \
