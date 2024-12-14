@@ -12,7 +12,7 @@
 >
 > - *[Tech-Spec : 게시글 단 건 조회]()*
 >
-> - *[Tech-Spec : 게시글 작성]()*
+> - *[Tech-Spec : 게시글 작성](https://github.com/leonroars/hh7_precourse/wiki/Tech%E2%80%90Spec-:-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%91%EC%84%B1)*
 >
 > - *[Tech-Spec : 게시글 수정]()*
 >
